@@ -1,0 +1,2295 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Febriansyah Azhari - Source Code Portfolio (PDF Ready)</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap');
+    
+    @page {
+      margin: 15mm;
+      size: A4;
+    }
+    
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #0f0728;
+      color: #e2e8f0;
+      margin: 0;
+      padding: 20px;
+      line-height: 1.5;
+    }
+
+    @media print {
+      body {
+        background-color: #ffffff !important;
+        color: #0f172a !important;
+        padding: 0 !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .file-card {
+        page-break-inside: avoid;
+        border: 1px solid #cbd5e1 !important;
+        background: #f8fafc !important;
+        color: #0f172a !important;
+        box-shadow: none !important;
+      }
+      pre {
+        background-color: #f1f5f9 !important;
+        color: #0f172a !important;
+        border: 1px solid #e2e8f0 !important;
+      }
+      .header-container {
+        background: #f1f5f9 !important;
+        color: #0f172a !important;
+        border: 1px solid #cbd5e1 !important;
+      }
+      h1, h2, h3, .accent-text {
+        color: #4f46e5 !important;
+      }
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .header-container {
+      background: linear-gradient(135deg, #1e0d45 0%, #2e1065 100%);
+      border: 1px solid #7c3aed;
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 24px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    }
+
+    .print-bar {
+      position: sticky;
+      top: 10px;
+      z-index: 100;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #4c1d95;
+      padding: 12px 20px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+    }
+
+    .btn-download {
+      background: linear-gradient(135deg, #a855f7, #6366f1);
+      color: white;
+      border: none;
+      padding: 10px 22px;
+      font-size: 14px;
+      font-weight: 700;
+      border-radius: 8px;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(168,85,247,0.4);
+      transition: all 0.2s;
+    }
+
+    .btn-download:hover {
+      transform: scale(1.03);
+      background: linear-gradient(135deg, #9333ea, #4f46e5);
+    }
+
+    .file-card {
+      background: #170b3b;
+      border: 1px solid #4c1d95;
+      border-radius: 12px;
+      margin-bottom: 24px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+
+    .file-header {
+      background: #231057;
+      padding: 10px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #4c1d95;
+      font-family: 'Fira Code', monospace;
+      font-weight: 600;
+      color: #c084fc;
+      font-size: 14px;
+    }
+
+    pre {
+      margin: 0;
+      padding: 16px;
+      background-color: #0b041a;
+      color: #e2e8f0;
+      font-family: 'Fira Code', monospace;
+      font-size: 11.5px;
+      overflow-x: auto;
+      white-space: pre-wrap;
+      word-break: break-all;
+    }
+
+    .tag {
+      background: #581c87;
+      color: #e9d5ff;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="print-bar no-print">
+      <div>
+        <strong style="color: #fff; font-size: 15px;">📄 Febriansyah Azhari - Complete Source Code</strong>
+        <span style="color: #d8b4fe; font-size: 12px; margin-left: 10px;">Tekan tombol untuk simpan sebagai PDF</span>
+      </div>
+      <button class="btn-download" onclick="window.print()">🖨️ Simpan / Cetak ke PDF</button>
+    </div>
+
+    <div class="header-container">
+      <h1 style="margin: 0 0 8px 0; font-size: 26px; color: #fff;">Documentasi & Source Code Lengkap</h1>
+      <p style="margin: 0 0 12px 0; color: #c084fc; font-size: 15px;">Portfolio Project: <strong>Febriansyah Azhari</strong></p>
+      <div style="font-size: 12.5px; color: #cbd5e1; display: flex; flex-wrap: wrap; gap: 15px;">
+        <span>👤 <strong>Nama:</strong> Febriansyah Azhari</span>
+        <span>📧 <strong>Email:</strong> acccomunity830@gmail.com</span>
+        <span>📱 <strong>WhatsApp:</strong> 085693279701</span>
+        <span>⚡ <strong>Stack:</strong> React, TypeScript, Tailwind CSS, Vite</span>
+      </div>
+    </div>
+
+    <div class="file-card">
+      <div class="file-header">
+        <span>📁 package.json</span>
+        <span class="tag">.json</span>
+      </div>
+      <pre><code>{
+  &quot;name&quot;: &quot;react-example&quot;,
+  &quot;private&quot;: true,
+  &quot;version&quot;: &quot;0.0.0&quot;,
+  &quot;type&quot;: &quot;module&quot;,
+  &quot;scripts&quot;: {
+    &quot;dev&quot;: &quot;vite --port=3000 --host=0.0.0.0&quot;,
+    &quot;build&quot;: &quot;vite build&quot;,
+    &quot;preview&quot;: &quot;vite preview&quot;,
+    &quot;clean&quot;: &quot;rm -rf dist server.js&quot;,
+    &quot;lint&quot;: &quot;tsc --noEmit&quot;
+  },
+  &quot;dependencies&quot;: {
+    &quot;@google/genai&quot;: &quot;^2.4.0&quot;,
+    &quot;@tailwindcss/vite&quot;: &quot;^4.1.14&quot;,
+    &quot;@types/canvas-confetti&quot;: &quot;^1.9.0&quot;,
+    &quot;@vitejs/plugin-react&quot;: &quot;^5.0.4&quot;,
+    &quot;canvas-confetti&quot;: &quot;^1.9.4&quot;,
+    &quot;dotenv&quot;: &quot;^17.2.3&quot;,
+    &quot;express&quot;: &quot;^4.21.2&quot;,
+    &quot;lucide-react&quot;: &quot;^0.546.0&quot;,
+    &quot;motion&quot;: &quot;^12.23.24&quot;,
+    &quot;qrcode&quot;: &quot;^1.5.4&quot;,
+    &quot;react&quot;: &quot;^19.0.1&quot;,
+    &quot;react-dom&quot;: &quot;^19.0.1&quot;,
+    &quot;vite&quot;: &quot;^6.2.3&quot;
+  },
+  &quot;devDependencies&quot;: {
+    &quot;@types/express&quot;: &quot;^4.17.21&quot;,
+    &quot;@types/node&quot;: &quot;^22.14.0&quot;,
+    &quot;@types/qrcode&quot;: &quot;^1.5.6&quot;,
+    &quot;autoprefixer&quot;: &quot;^10.4.21&quot;,
+    &quot;esbuild&quot;: &quot;^0.25.0&quot;,
+    &quot;tailwindcss&quot;: &quot;^4.1.14&quot;,
+    &quot;tsx&quot;: &quot;^4.21.0&quot;,
+    &quot;typescript&quot;: &quot;~5.8.2&quot;,
+    &quot;vite&quot;: &quot;^6.2.3&quot;
+  }
+}
+</code></pre>
+    </div>
+
+    <div class="file-card">
+      <div class="file-header">
+        <span>📁 vite.config.ts</span>
+        <span class="tag">.ts</span>
+      </div>
+      <pre><code>import tailwindcss from &#039;@tailwindcss/vite&#039;;
+import react from &#039;@vitejs/plugin-react&#039;;
+import path from &#039;path&#039;;
+import {defineConfig} from &#039;vite&#039;;
+
+export default defineConfig(() =&gt; {
+  return {
+    plugins: [react(), tailwindcss()],
+    resolve: {
+      alias: {
+        &#039;@&#039;: path.resolve(__dirname, &#039;.&#039;),
+      },
+    },
+    server: {
+      // HMR is disabled in AI Studio via DISABLE_HMR env var.
+      // Do not modifyâfile watching is disabled to prevent flickering during agent edits.
+      hmr: process.env.DISABLE_HMR !== &#039;true&#039;,
+      // Disable file watching when DISABLE_HMR is true to save CPU during agent edits.
+      watch: process.env.DISABLE_HMR === &#039;true&#039; ? null : {},
+    },
+  };
+});
+</code></pre>
+    </div>
+
+    <div class="file-card">
+      <div class="file-header">
+        <span>📁 tsconfig.json</span>
+        <span class="tag">.json</span>
+      </div>
+      <pre><code>{
+  &quot;compilerOptions&quot;: {
+    &quot;target&quot;: &quot;ES2022&quot;,
+    &quot;experimentalDecorators&quot;: true,
+    &quot;useDefineForClassFields&quot;: false,
+    &quot;module&quot;: &quot;ESNext&quot;,
+    &quot;lib&quot;: [
+      &quot;ES2022&quot;,
+      &quot;DOM&quot;,
+      &quot;DOM.Iterable&quot;
+    ],
+    &quot;skipLibCheck&quot;: true,
+    &quot;moduleResolution&quot;: &quot;bundler&quot;,
+    &quot;isolatedModules&quot;: true,
+    &quot;moduleDetection&quot;: &quot;force&quot;,
+    &quot;allowJs&quot;: true,
+    &quot;jsx&quot;: &quot;react-jsx&quot;,
+    &quot;paths&quot;: {
+      &quot;@/*&quot;: [
+        &quot;./*&quot;
+      ]
+    },
+    &quot;allowImportingTsExtensions&quot;: true,
+    &quot;noEmit&quot;: true
+  }
+}
+</code></pre>
+    </div>
+
+    <div class="file-card">
+      <div class="file-header">
+        <span>📁 index.html</span>
+        <span class="tag">.html</span>
+      </div>
+      <pre><code>&lt;!doctype html&gt;
+&lt;html lang=&quot;id&quot; class=&quot;dark scroll-smooth&quot;&gt;
+  &lt;head&gt;
+    &lt;meta charset=&quot;UTF-8&quot; /&gt;
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot; /&gt;
+    &lt;title&gt;Febriansyah Azhari — Portfolio&lt;/title&gt;
+    &lt;meta name=&quot;description&quot; content=&quot;Portfolio Febriansyah Azhari - 17 y/o Web Developer &amp; Student from Indonesia.&quot; /&gt;
+    &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot; /&gt;
+    &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.gstatic.com&quot; crossorigin /&gt;
+    &lt;link href=&quot;https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;family=Outfit:wght@400;500;600;700;800;900&amp;family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&amp;family=Fira+Code:wght@400;500;600&amp;display=swap&quot; rel=&quot;stylesheet&quot; /&gt;
+    &lt;meta property=&quot;og:title&quot; content=&quot;Febriansyah Azhari — Portfolio&quot; /&gt;
+    &lt;meta property=&quot;og:description&quot; content=&quot;Portfolio Febriansyah Azhari - 17 y/o Web Developer &amp; Student from Indonesia.&quot; /&gt;
+    &lt;meta property=&quot;og:type&quot; content=&quot;website&quot; /&gt;
+    &lt;meta name=&quot;twitter:card&quot; content=&quot;summary_large_image&quot; /&gt;
+    &lt;style&gt;
+      /* Custom scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #07030d;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #2e184e;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #6332a6;
+      }
+    &lt;/style&gt;
+  &lt;/head&gt;
+  &lt;body class=&quot;bg-[#07030d] text-slate-100 antialiased selection:bg-purple-600 selection:text-white font-sans overflow-x-hidden&quot;&gt;
+    &lt;div id=&quot;root&quot;&gt;&lt;/div&gt;
+    &lt;script type=&quot;module&quot; src=&quot;/src/main.tsx&quot;&gt;&lt;/script&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+
+</code></pre>
+    </div>
+
+    <div class="file-card">
+      <div class="file-header">
+        <span>📁 src/main.tsx</span>
+        <span class="tag">.tsx</span>
+      </div>
+      <pre><code>import {StrictMode} from &#039;react&#039;;
+import {createRoot} from &#039;react-dom/client&#039;;
+import App from &#039;./App.tsx&#039;;
+import &#039;./index.css&#039;;
+
+createRoot(document.getElementById(&#039;root&#039;)!).render(
+  &lt;StrictMode&gt;
+    &lt;App /&gt;
+  &lt;/StrictMode&gt;,
+);
+</code></pre>
+    </div>
+
+    <div class="file-card">
+      <div class="file-header">
+        <span>📁 src/App.tsx</span>
+        <span class="tag">.tsx</span>
+      </div>
+      <pre><code>import React, { useState } from &#039;react&#039;;
+import { AnimatePresence, motion } from &#039;motion/react&#039;;
+import { LoadingScreen } from &#039;./components/LoadingScreen&#039;;
+import { Navbar } from &#039;./components/Navbar&#039;;
+import { HeroSection } from &#039;./components/HeroSection&#039;;
+import { MarqueeTicker } from &#039;./components/MarqueeTicker&#039;;
+import { AboutSection } from &#039;./components/AboutSection&#039;;
+import { SkillsSection } from &#039;./components/SkillsSection&#039;;
+import { ContactSection } from &#039;./components/ContactSection&#039;;
+import { Footer } from &#039;./components/Footer&#039;;
+import { ParticleBackground } from &#039;./components/ParticleBackground&#039;;
+import { HireModal } from &#039;./components/HireModal&#039;;
+
+export default function App() {
+  const [isLoading, setIsLoading] = useState(true);
+  const [hireModalOpen, setHireModalOpen] = useState(false);
+
+  const scrollTo = (id: string) =&gt; {
+    const el = document.getElementById(id);
+    if (el) {
+      const yOffset = -80;
+      const y = el.getBoundingClientRect().top + window.pageYOffset + yOffset;
+      window.scrollTo({ top: y, behavior: &#039;smooth&#039; });
+    }
+  };
+
+  return (
+    &lt;div className=&quot;relative min-h-screen bg-[#07030d] text-slate-100 selection:bg-purple-600 selection:text-white overflow-x-hidden font-sans&quot;&gt;
+      {/* Intro Loading Screen */}
+      &lt;AnimatePresence&gt;
+        {isLoading &amp;&amp; (
+          &lt;LoadingScreen onComplete={() =&gt; setIsLoading(false)} /&gt;
+        )}
+      &lt;/AnimatePresence&gt;
+
+      {/* Main Portfolio Content */}
+      &lt;motion.div
+        initial={{ opacity: 0 }}
+        animate={{ opacity: isLoading ? 0 : 1 }}
+        transition={{ duration: 0.6 }}
+        className=&quot;relative z-10 flex flex-col min-h-screen&quot;
+      &gt;
+        {/* Interactive starry particle canvas */}
+        &lt;ParticleBackground /&gt;
+
+        {/* Floating Top Navbar */}
+        &lt;Navbar onHireClick={() =&gt; setHireModalOpen(true)} /&gt;
+
+        &lt;main className=&quot;flex-grow&quot;&gt;
+          {/* Hero Section */}
+          &lt;HeroSection
+            onContactClick={() =&gt; scrollTo(&#039;contact&#039;)}
+            onAboutMe={() =&gt; scrollTo(&#039;about&#039;)}
+          /&gt;
+
+          {/* Marquee Ticker 1 */}
+          &lt;MarqueeTicker /&gt;
+
+          {/* About Section */}
+          &lt;AboutSection /&gt;
+
+          {/* Skills Section */}
+          &lt;SkillsSection /&gt;
+
+          {/* Marquee Ticker 2 (Reverse) */}
+          &lt;MarqueeTicker reverse /&gt;
+
+          {/* Contact Section */}
+          &lt;ContactSection /&gt;
+        &lt;/main&gt;
+
+        {/* Footer */}
+        &lt;Footer /&gt;
+
+        {/* Hire Me / Collaboration Modal */}
+        &lt;HireModal
+          isOpen={hireModalOpen}
+          onClose={() =&gt; setHireModalOpen(false)}
+        /&gt;
+      &lt;/motion.div&gt;
+    &lt;/div&gt;
+  );
+}
+</code></pre>
+    </div>
+
+    <div class="file-card">
+      <div class="file-header">
+        <span>📁 src/index.css</span>
+        <span class="tag">.css</span>
+      </div>
+      <pre><code>@import &quot;tailwindcss&quot;;
+
+@layer base {
+  body {
+    font-family: &#039;Plus Jakarta Sans&#039;, -apple-system, BlinkMacSystemFont, &#039;Segoe UI&#039;, Roboto, sans-serif;
+  }
+
+  h1, h2, h3, .font-heading {
+    font-family: &#039;Outfit&#039;, sans-serif;
+  }
+
+  .font-signature {
+    font-family: &#039;Caveat&#039;, cursive;
+  }
+
+  .font-mono {
+    font-family: &#039;Fira Code&#039;, monospace;
+  }
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-12px) rotate(1deg);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.4;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.7;
+    transform: scale(1.08);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 28s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+.animate-float {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+.animate-glow {
+  animation: pulseGlow 4s ease-in-out infinite;
+}
+
+/* Glassmorphism styles */
+.glass-panel {
+  background: rgba(14, 8, 28, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(168, 85, 247, 0.15);
+}
+
+.glass-card {
+  background: rgba(18, 10, 36, 0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card:hover {
+  border-color: rgba(168, 85, 247, 0.4);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px -10px rgba(147, 51, 234, 0.25);
+}
+
+</code></pre>
+    </div>
+
+    <div class="file-card">
+      <div class="file-header">
+        <span>📁 src/types.ts</span>
+        <span class="tag">.ts</span>
+      </div>
+      <pre><code>export interface Project {
+  id: string;
+  title: string;
+  year: string;
+  description: string;
+  tags: string[];
+  category: string;
+  link?: string;
+  github?: string;
+  demoUrl?: string;
+  featured?: boolean;
+  longDescription?: string;
+  features?: string[];
+  imagePlaceholderColor?: string;
+}
+
+export interface SkillItem {
+  name: string;
+  level: number; // percentage
+  color: string;
+  iconName?: string;
+}
+
+export interface ToolItem {
+  name: string;
+  category: &#039;tool&#039; | &#039;framework&#039; | &#039;workflow&#039;;
+}
+
+export interface StatItem {
+  value: string;
+  label: string;
+}
+
+export interface SocialLink {
+  name: string;
+  url: string;
+  icon: string;
+  handle: string;
+}
+</code></pre>
+    </div>
+
+    <div class="file-card">
+      <div class="file-header">
+        <span>📁 src/data/portfolioData.ts</span>
+        <span class="tag">.ts</span>
+      </div>
+      <pre><code>import { SkillItem, StatItem, SocialLink } from &#039;../types&#039;;
+
+export const PERSONAL_INFO = {
+  name: &quot;Febriansyah Azhari&quot;,
+  nickname: &quot;Febri&quot;,
+  age: &quot;17 Tahun&quot;,
+  role: &quot;Junior Developer &amp; Designer&quot;,
+  status: &quot;Pelajar&quot;,
+  gender: &quot;Male&quot;,
+  education: &quot;Pelajar&quot;,
+  location: &quot;Indonesia&quot;,
+  email: &quot;acccomunity830@gmail.com&quot;,
+  whatsapp: &quot;085693279701&quot;,
+  whatsappUrl: &quot;https://wa.me/6285693279701?text=Halo%20Febriansyah,%20saya%20tertarik%20untuk%20berkolaborasi!&quot;,
+  instagramUrl: &quot;https://www.instagram.com/rx.yannz?igsh=MTJ3YnY2cGZhZHgxcg==&quot;,
+  heroSubtitle: &quot;STUDENT • TECHNOLOGY &amp; ORGANIZATIONS • 17 Y/O&quot;,
+  heroBio: &quot;Pelajar yang aktif mencoba hal baru, berorganisasi, serta passionate di dunia teknologi dan kreativitas digital.&quot;,
+  aboutBio: &quot;Halo! Nama saya Febriansyah Azhari. Saya adalah seorang pelajar yang senang mencoba hal-hal baru dan aktif dalam berbagai kegiatan di sekolah, terutama dalam bidang organisasi dan kepanitiaan.\n\nSaya memiliki ketertarikan pada dunia teknologi, kreativitas, dan organisasi. Saya juga senang bekerja sama dengan orang lain, belajar dari pengalaman, serta mengembangkan kemampuan diri agar menjadi lebih baik.\n\nSaya percaya bahwa setiap pengalaman, baik keberhasilan maupun kesalahan, dapat menjadi pembelajaran untuk berkembang. Ke depannya, saya ingin terus meningkatkan kemampuan, menjadi pribadi yang lebih bertanggung jawab, percaya diri, dan bisa memberikan kontribusi positif bagi orang-orang di sekitar saya.&quot;,
+  developerMotto: &quot;Setiap pengalaman, baik keberhasilan maupun kesalahan, adalah pembelajaran berharga untuk terus berkembang.&quot;,
+  mottoAuthor: &quot;Febriansyah Azhari&quot;,
+  availabilityStatus: &quot;Available for collaboration&quot;,
+};
+
+export const SKILLS_LIST: SkillItem[] = [
+  { name: &quot;HTML&quot;, level: 90, color: &quot;#E34F26&quot; },
+  { name: &quot;JavaScript&quot;, level: 80, color: &quot;#F7DF1E&quot; },
+  { name: &quot;Java&quot;, level: 75, color: &quot;#EA2D2E&quot; },
+  { name: &quot;Python&quot;, level: 75, color: &quot;#3776AB&quot; },
+  { name: &quot;Figma&quot;, level: 85, color: &quot;#F24E1E&quot; },
+  { name: &quot;Canva&quot;, level: 90, color: &quot;#00C4CC&quot; },
+];
+
+export const TOOLS_LIST: string[] = [
+  &quot;HTML&quot;,
+  &quot;Figma&quot;,
+  &quot;Java&quot;,
+  &quot;JavaScript&quot;,
+  &quot;Python&quot;,
+  &quot;Canva&quot;,
+  &quot;VS Code&quot;,
+  &quot;Git&quot;,
+  &quot;Browser DevTools&quot;
+];
+
+export const STATS: StatItem[] = [
+  { value: &quot;6&quot;, label: &quot;Core Skills&quot; },
+  { value: &quot;17&quot;, label: &quot;Tahun&quot; },
+  { value: &quot;100%&quot;, label: &quot;Semangat Belajar&quot; },
+];
+
+export const MARQUEE_ITEMS = [
+  &quot;HTML&quot;,
+  &quot;Figma&quot;,
+  &quot;Java&quot;,
+  &quot;JavaScript&quot;,
+  &quot;Python&quot;,
+  &quot;Canva&quot;,
+  &quot;UI/UX Design&quot;,
+  &quot;Web Development&quot;,
+  &quot;Problem Solving&quot;,
+  &quot;Graphic Design&quot;
+];
+
+export const SOCIAL_LINKS: SocialLink[] = [
+  {
+    name: &quot;Instagram&quot;,
+    url: &quot;https://www.instagram.com/rx.yannz?igsh=MTJ3YnY2cGZhZHgxcg==&quot;,
+    icon: &quot;instagram&quot;,
+    handle: &quot;@rx.yannz&quot;
+  },
+  {
+    name: &quot;WhatsApp&quot;,
+    url: &quot;https://wa.me/6285693279701?text=Halo%20Febriansyah,%20saya%20tertarik%20untuk%20berkolaborasi!&quot;,
+    icon: &quot;whatsapp&quot;,
+    handle: &quot;085693279701&quot;
+  }
+];
+
+</code></pre>
+    </div>
+
+    <div class="file-card">
+      <div class="file-header">
+        <span>📁 src/components/Navbar.tsx</span>
+        <span class="tag">.tsx</span>
+      </div>
+      <pre><code>import React, { useState, useEffect } from &#039;react&#039;;
+import { motion, AnimatePresence } from &#039;motion/react&#039;;
+import { Code2, ChevronRight, Menu, X, Sparkles } from &#039;lucide-react&#039;;
+import { PERSONAL_INFO } from &#039;../data/portfolioData&#039;;
+
+interface NavbarProps {
+  onHireClick: () =&gt; void;
+}
+
+export const Navbar: React.FC&lt;NavbarProps&gt; = ({ onHireClick }) =&gt; {
+  const [activeSection, setActiveSection] = useState(&#039;home&#039;);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  const navLinks = [
+    { id: &#039;home&#039;, label: &#039;Home&#039; },
+    { id: &#039;about&#039;, label: &#039;About&#039; },
+    { id: &#039;skills&#039;, label: &#039;Skills&#039; },
+    { id: &#039;contact&#039;, label: &#039;Contact&#039; },
+  ];
+
+  useEffect(() =&gt; {
+    const handleScroll = () =&gt; {
+      setScrolled(window.scrollY &gt; 20);
+
+      const sections = navLinks.map((link) =&gt; document.getElementById(link.id));
+      const scrollPosition = window.scrollY + 200;
+
+      for (let i = sections.length - 1; i &gt;= 0; i--) {
+        const section = sections[i];
+        if (section &amp;&amp; section.offsetTop &lt;= scrollPosition) {
+          setActiveSection(navLinks[i].id);
+          break;
+        }
+      }
+    };
+
+    window.addEventListener(&#039;scroll&#039;, handleScroll);
+    return () =&gt; window.removeEventListener(&#039;scroll&#039;, handleScroll);
+  }, []);
+
+  const scrollToSection = (id: string) =&gt; {
+    setMobileMenuOpen(false);
+    const element = document.getElementById(id);
+    if (element) {
+      const yOffset = -80;
+      const y = element.getBoundingClientRect().top + window.pageYOffset + yOffset;
+      window.scrollTo({ top: y, behavior: &#039;smooth&#039; });
+    }
+  };
+
+  return (
+    &lt;header className=&quot;fixed top-0 left-0 right-0 z-40 flex justify-center px-4 py-4 sm:py-6 pointer-events-none&quot;&gt;
+      &lt;motion.nav
+        initial={{ y: -50, opacity: 0 }}
+        animate={{ y: 0, opacity: 1 }}
+        transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+        className={`pointer-events-auto flex items-center justify-between gap-2 sm:gap-6 px-3 sm:px-5 py-2.5 rounded-full border transition-all duration-300 ${
+          scrolled
+            ? &#039;bg-[#0e0720]/85 border-purple-500/30 shadow-[0_8px_30px_rgb(0,0,0,0.45)] backdrop-blur-xl&#039;
+            : &#039;bg-[#120a28]/70 border-purple-500/20 backdrop-blur-md&#039;
+        }`}
+      &gt;
+        {/* Brand / Logo */}
+        &lt;button
+          onClick={() =&gt; scrollToSection(&#039;home&#039;)}
+          className=&quot;flex items-center gap-2 px-2.5 py-1.5 rounded-full hover:bg-purple-950/40 transition-colors group cursor-pointer&quot;
+        &gt;
+          &lt;span className=&quot;flex items-center justify-center w-7 h-7 rounded-full bg-purple-950/80 border border-purple-500/40 text-purple-300 group-hover:scale-105 transition-transform&quot;&gt;
+            &lt;Code2 size={14} className=&quot;text-purple-400&quot; /&gt;
+          &lt;/span&gt;
+          &lt;span className=&quot;font-heading font-bold text-sm tracking-wide text-white group-hover:text-purple-300 transition-colors&quot;&gt;
+            {PERSONAL_INFO.nickname}
+          &lt;/span&gt;
+        &lt;/button&gt;
+
+        {/* Desktop Navigation Links */}
+        &lt;div className=&quot;hidden md:flex items-center gap-1 bg-[#1a0f35]/50 px-2 py-1 rounded-full border border-purple-500/10&quot;&gt;
+          {navLinks.map((link) =&gt; {
+            const isActive = activeSection === link.id;
+            return (
+              &lt;button
+                key={link.id}
+                onClick={() =&gt; scrollToSection(link.id)}
+                className={`relative px-3.5 py-1.5 rounded-full text-xs font-medium transition-all duration-200 cursor-pointer ${
+                  isActive
+                    ? &#039;text-white font-semibold&#039;
+                    : &#039;text-purple-200/70 hover:text-white hover:bg-purple-900/20&#039;
+                }`}
+              &gt;
+                {isActive &amp;&amp; (
+                  &lt;motion.div
+                    layoutId=&quot;activeNavPill&quot;
+                    className=&quot;absolute inset-0 rounded-full bg-purple-600/30 border border-purple-400/40 -z-10 shadow-[0_0_12px_rgba(168,85,247,0.3)]&quot;
+                    transition={{ type: &#039;spring&#039;, stiffness: 380, damping: 30 }}
+                  /&gt;
+                )}
+                {link.label}
+              &lt;/button&gt;
+            );
+          })}
+        &lt;/div&gt;
+
+        {/* Right CTA Button */}
+        &lt;div className=&quot;flex items-center gap-2&quot;&gt;
+          &lt;button
+            onClick={onHireClick}
+            className=&quot;flex items-center gap-1.5 px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs font-semibold text-white bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 border border-purple-400/30 shadow-[0_0_15px_rgba(147,51,234,0.35)] hover:shadow-[0_0_22px_rgba(168,85,247,0.55)] transition-all transform hover:scale-[1.03] active:scale-[0.98] cursor-pointer&quot;
+          &gt;
+            &lt;span&gt;Hire Me&lt;/span&gt;
+            &lt;ChevronRight size={13} className=&quot;text-purple-200&quot; /&gt;
+          &lt;/button&gt;
+
+          {/* Mobile Menu Toggle Button */}
+          &lt;button
+            onClick={() =&gt; setMobileMenuOpen(!mobileMenuOpen)}
+            className=&quot;md:hidden p-2 rounded-full bg-purple-950/60 border border-purple-500/20 text-purple-200 hover:text-white&quot;
+            aria-label=&quot;Toggle Navigation Menu&quot;
+          &gt;
+            {mobileMenuOpen ? &lt;X size={16} /&gt; : &lt;Menu size={16} /&gt;}
+          &lt;/button&gt;
+        &lt;/div&gt;
+      &lt;/motion.nav&gt;
+
+      {/* Mobile Drawer Menu */}
+      &lt;AnimatePresence&gt;
+        {mobileMenuOpen &amp;&amp; (
+          &lt;motion.div
+            initial={{ opacity: 0, y: -20, scale: 0.95 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            exit={{ opacity: 0, y: -20, scale: 0.95 }}
+            transition={{ duration: 0.2 }}
+            className=&quot;pointer-events-auto md:hidden fixed top-20 left-4 right-4 bg-[#110726]/95 border border-purple-500/30 rounded-2xl p-4 shadow-2xl backdrop-blur-2xl z-50 flex flex-col gap-2&quot;
+          &gt;
+            {navLinks.map((link) =&gt; (
+              &lt;button
+                key={link.id}
+                onClick={() =&gt; scrollToSection(link.id)}
+                className={`flex items-center justify-between px-4 py-3 rounded-xl text-sm font-medium transition-colors ${
+                  activeSection === link.id
+                    ? &#039;bg-purple-600/30 text-white border border-purple-400/30 font-semibold&#039;
+                    : &#039;text-purple-200/80 hover:bg-purple-950/40 hover:text-white&#039;
+                }`}
+              &gt;
+                &lt;span&gt;{link.label}&lt;/span&gt;
+                {activeSection === link.id &amp;&amp; &lt;Sparkles size={14} className=&quot;text-purple-400&quot; /&gt;}
+              &lt;/button&gt;
+            ))}
+          &lt;/motion.div&gt;
+        )}
+      &lt;/AnimatePresence&gt;
+    &lt;/header&gt;
+  );
+};
+</code></pre>
+    </div>
+
+    <div class="file-card">
+      <div class="file-header">
+        <span>📁 src/components/HeroSection.tsx</span>
+        <span class="tag">.tsx</span>
+      </div>
+      <pre><code>import React from &#039;react&#039;;
+import { motion } from &#039;motion/react&#039;;
+import { ArrowUpRight, User, ChevronDown } from &#039;lucide-react&#039;;
+import { PERSONAL_INFO } from &#039;../data/portfolioData&#039;;
+
+interface HeroSectionProps {
+  onContactClick: () =&gt; void;
+  onAboutMe: () =&gt; void;
+}
+
+export const HeroSection: React.FC&lt;HeroSectionProps&gt; = ({ onContactClick, onAboutMe }) =&gt; {
+  return (
+    &lt;section
+      id=&quot;home&quot;
+      className=&quot;relative min-h-[90vh] sm:min-h-screen flex flex-col items-center justify-center text-center px-4 pt-28 pb-16 overflow-hidden&quot;
+    &gt;
+      {/* Background glow effects */}
+      &lt;div className=&quot;absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[340px] sm:w-[580px] h-[340px] sm:h-[580px] bg-purple-600/15 rounded-full blur-[110px] pointer-events-none -z-10&quot; /&gt;
+      &lt;div className=&quot;absolute top-1/2 left-1/3 -translate-x-1/2 -translate-y-1/2 w-[250px] sm:w-[400px] h-[250px] sm:h-[400px] bg-indigo-600/10 rounded-full blur-[90px] pointer-events-none -z-10&quot; /&gt;
+
+      &lt;div className=&quot;max-w-3xl mx-auto flex flex-col items-center z-10&quot;&gt;
+        {/* Top Status Pill */}
+        &lt;motion.div
+          initial={{ opacity: 0, y: -20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 0.1 }}
+          className=&quot;inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-purple-950/40 border border-purple-500/30 text-purple-300 text-xs font-medium backdrop-blur-md shadow-[0_0_15px_rgba(168,85,247,0.15)] mb-8&quot;
+        &gt;
+          &lt;span className=&quot;w-2 h-2 rounded-full bg-emerald-400 animate-pulse&quot; /&gt;
+          &lt;span&gt;Open to Learn &amp; Collaborate&lt;/span&gt;
+        &lt;/motion.div&gt;
+
+        {/* Main Display Name Title */}
+        &lt;motion.div
+          initial={{ opacity: 0, scale: 0.92 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.7, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
+          className=&quot;flex flex-col items-center justify-center mb-4 select-none&quot;
+        &gt;
+          &lt;h1 className=&quot;text-5xl sm:text-7xl md:text-8xl font-extrabold tracking-tight font-heading leading-tight text-white&quot;&gt;
+            &lt;span&gt;Febriansyah&lt;/span&gt;
+          &lt;/h1&gt;
+          &lt;h2 className=&quot;text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight font-heading bg-gradient-to-r from-purple-400 via-violet-300 to-indigo-300 bg-clip-text text-transparent -mt-2&quot;&gt;
+            Azhari
+          &lt;/h2&gt;
+        &lt;/motion.div&gt;
+
+        {/* Subtitle / Role */}
+        &lt;motion.div
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 0.35 }}
+          className=&quot;mb-5&quot;
+        &gt;
+          &lt;p className=&quot;text-xs sm:text-sm font-mono uppercase tracking-[0.25em] text-purple-300/80 font-semibold&quot;&gt;
+            {PERSONAL_INFO.heroSubtitle}
+          &lt;/p&gt;
+        &lt;/motion.div&gt;
+
+        {/* Bio text */}
+        &lt;motion.p
+          initial={{ opacity: 0, y: 15 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.45 }}
+          className=&quot;text-sm sm:text-base text-purple-200/80 max-w-xl leading-relaxed mb-9&quot;
+        &gt;
+          {PERSONAL_INFO.heroBio}
+        &lt;/motion.p&gt;
+
+        {/* Action CTA Buttons */}
+        &lt;motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.55 }}
+          className=&quot;flex flex-wrap items-center justify-center gap-3 sm:gap-4&quot;
+        &gt;
+          &lt;button
+            onClick={onContactClick}
+            className=&quot;flex items-center gap-2 px-6 py-3 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 border border-purple-400/30 shadow-[0_0_20px_rgba(147,51,234,0.4)] hover:shadow-[0_0_30px_rgba(168,85,247,0.6)] transition-all transform hover:-translate-y-0.5 active:translate-y-0 cursor-pointer&quot;
+          &gt;
+            &lt;span&gt;Hubungi Saya&lt;/span&gt;
+            &lt;ArrowUpRight size={16} className=&quot;text-purple-200&quot; /&gt;
+          &lt;/button&gt;
+
+          &lt;button
+            onClick={onAboutMe}
+            className=&quot;flex items-center gap-2 px-6 py-3 rounded-full text-sm font-semibold text-purple-200 bg-[#160b30]/80 hover:bg-purple-900/40 border border-purple-500/25 hover:border-purple-400/50 backdrop-blur-md transition-all transform hover:-translate-y-0.5 active:translate-y-0 cursor-pointer&quot;
+          &gt;
+            &lt;User size={15} className=&quot;text-purple-400&quot; /&gt;
+            &lt;span&gt;About Me&lt;/span&gt;
+          &lt;/button&gt;
+        &lt;/motion.div&gt;
+      &lt;/div&gt;
+
+      {/* Scroll Down Hint */}
+      &lt;motion.div
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ delay: 1, duration: 0.8 }}
+        className=&quot;absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1.5 text-purple-400/50 text-[11px] font-mono tracking-widest uppercase pointer-events-none&quot;
+      &gt;
+        &lt;span&gt;SCROLL&lt;/span&gt;
+        &lt;motion.div
+          animate={{ y: [0, 5, 0] }}
+          transition={{ repeat: Infinity, duration: 1.6, ease: &#039;easeInOut&#039; }}
+        &gt;
+          &lt;ChevronDown size={14} className=&quot;text-purple-400/60&quot; /&gt;
+        &lt;/motion.div&gt;
+      &lt;/motion.div&gt;
+    &lt;/section&gt;
+  );
+};
+</code></pre>
+    </div>
+
+    <div class="file-card">
+      <div class="file-header">
+        <span>📁 src/components/AboutSection.tsx</span>
+        <span class="tag">.tsx</span>
+      </div>
+      <pre><code>import React from &#039;react&#039;;
+import { motion } from &#039;motion/react&#039;;
+import { User, Calendar, MapPin, GraduationCap, Briefcase, Sparkles, Quote } from &#039;lucide-react&#039;;
+import { PERSONAL_INFO } from &#039;../data/portfolioData&#039;;
+
+export const AboutSection: React.FC = () =&gt; {
+  const infoCards = [
+    {
+      label: &#039;Nama&#039;,
+      value: PERSONAL_INFO.name,
+      icon: &lt;User size={16} className=&quot;text-purple-400&quot; /&gt;,
+    },
+    {
+      label: &#039;Umur&#039;,
+      value: PERSONAL_INFO.age,
+      icon: &lt;Calendar size={16} className=&quot;text-pink-400&quot; /&gt;,
+    },
+    {
+      label: &#039;Gender&#039;,
+      value: PERSONAL_INFO.gender,
+      icon: &lt;Sparkles size={16} className=&quot;text-indigo-400&quot; /&gt;,
+    },
+    {
+      label: &#039;Pendidikan&#039;,
+      value: PERSONAL_INFO.education,
+      icon: &lt;GraduationCap size={16} className=&quot;text-emerald-400&quot; /&gt;,
+    },
+    {
+      label: &#039;Status&#039;,
+      value: PERSONAL_INFO.status,
+      icon: &lt;Briefcase size={16} className=&quot;text-cyan-400&quot; /&gt;,
+    },
+    {
+      label: &#039;Location&#039;,
+      value: PERSONAL_INFO.location,
+      icon: &lt;MapPin size={16} className=&quot;text-rose-400&quot; /&gt;,
+    },
+  ];
+
+  return (
+    &lt;section id=&quot;about&quot; className=&quot;relative py-20 sm:py-28 px-4 max-w-6xl mx-auto z-10&quot;&gt;
+      {/* Section Header */}
+      &lt;div className=&quot;flex flex-col items-start mb-12 sm:mb-16&quot;&gt;
+        &lt;motion.div
+          initial={{ opacity: 0, x: -15 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          viewport={{ once: true }}
+          className=&quot;inline-flex items-center gap-2 px-3 py-1 rounded-md bg-purple-950/60 border border-purple-500/25 text-purple-300 text-xs font-mono tracking-widest uppercase mb-3&quot;
+        &gt;
+          &lt;span className=&quot;w-1.5 h-1.5 rounded-full bg-purple-400&quot; /&gt;
+          ABOUT
+        &lt;/motion.div&gt;
+        &lt;motion.h2
+          initial={{ opacity: 0, y: 15 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5 }}
+          className=&quot;text-3xl sm:text-5xl font-bold font-heading text-white tracking-tight&quot;
+        &gt;
+          A bit about myself.
+        &lt;/motion.h2&gt;
+      &lt;/div&gt;
+
+      &lt;div className=&quot;grid grid-cols-1 lg:grid-cols-12 gap-8 items-start&quot;&gt;
+        {/* Left Column: Stylized Signature Card */}
+        &lt;motion.div
+          initial={{ opacity: 0, y: 25 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className=&quot;lg:col-span-5 h-full&quot;
+        &gt;
+          &lt;div className=&quot;relative rounded-3xl bg-[#110724] border border-purple-500/20 p-8 sm:p-10 flex flex-col items-center justify-center min-h-[380px] sm:min-h-[440px] overflow-hidden group shadow-xl&quot;&gt;
+            {/* Ambient inner glow */}
+            &lt;div className=&quot;absolute inset-0 bg-gradient-to-b from-purple-900/15 via-transparent to-purple-950/40 pointer-events-none&quot; /&gt;
+            &lt;div className=&quot;absolute -bottom-10 -right-10 w-48 h-48 bg-purple-600/20 rounded-full blur-3xl pointer-events-none&quot; /&gt;
+            &lt;div className=&quot;absolute -top-10 -left-10 w-48 h-48 bg-indigo-600/20 rounded-full blur-3xl pointer-events-none&quot; /&gt;
+
+            {/* Decorative tech grid lines */}
+            &lt;div className=&quot;absolute inset-0 opacity-10 bg-[linear-gradient(to_right,#8b5cf615_1px,transparent_1px),linear-gradient(to_bottom,#8b5cf615_1px,transparent_1px)] bg-[size:24px_24px]&quot; /&gt;
+
+            {/* Signature Graphic */}
+            &lt;div className=&quot;relative z-10 flex flex-col items-center text-center&quot;&gt;
+              &lt;span className=&quot;text-xs font-mono tracking-widest text-purple-400/60 uppercase mb-4&quot;&gt;
+                DIGITAL IDENTITY
+              &lt;/span&gt;
+              
+              &lt;h3 className=&quot;font-signature text-7xl sm:text-8xl md:text-9xl text-transparent bg-gradient-to-r from-white via-purple-200 to-purple-400 bg-clip-text font-bold select-none drop-shadow-[0_0_25px_rgba(168,85,247,0.35)] transform -rotate-3 transition-transform group-hover:scale-105 duration-300&quot;&gt;
+                {PERSONAL_INFO.nickname}
+              &lt;/h3&gt;
+
+              &lt;div className=&quot;w-16 h-0.5 bg-gradient-to-r from-transparent via-purple-400 to-transparent mt-4 mb-3&quot; /&gt;
+
+              &lt;p className=&quot;text-xs font-mono text-purple-300/80 font-medium&quot;&gt;
+                {PERSONAL_INFO.name}
+              &lt;/p&gt;
+              &lt;p className=&quot;text-[11px] text-purple-400/50 mt-0.5&quot;&gt;
+                Junior Developer &amp; Designer
+              &lt;/p&gt;
+            &lt;/div&gt;
+
+            {/* Corner visual marks */}
+            &lt;div className=&quot;absolute top-4 left-4 text-purple-500/30 text-xs font-mono&quot;&gt;+&lt;/div&gt;
+            &lt;div className=&quot;absolute top-4 right-4 text-purple-500/30 text-xs font-mono&quot;&gt;+&lt;/div&gt;
+            &lt;div className=&quot;absolute bottom-4 left-4 text-purple-500/30 text-xs font-mono&quot;&gt;+&lt;/div&gt;
+            &lt;div className=&quot;absolute bottom-4 right-4 text-purple-500/30 text-xs font-mono&quot;&gt;+&lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/motion.div&gt;
+
+        {/* Right Column: Bio Paragraph &amp; Bento Cards */}
+        &lt;div className=&quot;lg:col-span-7 flex flex-col gap-6&quot;&gt;
+          {/* Bio Story */}
+          &lt;motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5, delay: 0.1 }}
+            className=&quot;space-y-3.5 text-purple-200/90 leading-relaxed text-sm sm:text-base&quot;
+          &gt;
+            &lt;p&gt;
+              Halo! Nama saya &lt;span className=&quot;text-white font-semibold&quot;&gt;{PERSONAL_INFO.name}&lt;/span&gt;. Saya adalah seorang pelajar yang senang mencoba hal-hal baru dan aktif dalam berbagai kegiatan di sekolah, terutama dalam bidang organisasi dan kepanitiaan.
+            &lt;/p&gt;
+            &lt;p className=&quot;text-purple-300/85 text-sm&quot;&gt;
+              Saya memiliki ketertarikan pada dunia teknologi, kreativitas, dan organisasi. Saya juga senang bekerja sama dengan orang lain, belajar dari pengalaman, serta mengembangkan kemampuan diri agar menjadi lebih baik.
+            &lt;/p&gt;
+            &lt;p className=&quot;text-purple-300/75 text-sm&quot;&gt;
+              Saya percaya bahwa setiap pengalaman, baik keberhasilan maupun kesalahan, dapat menjadi pembelajaran untuk berkembang. Ke depannya, saya ingin terus meningkatkan kemampuan, menjadi pribadi yang lebih bertanggung jawab, percaya diri, dan bisa memberikan kontribusi positif bagi orang-orang di sekitar saya.
+            &lt;/p&gt;
+          &lt;/motion.div&gt;
+
+          {/* 6 Bento Info Grid Cards */}
+          &lt;motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5, delay: 0.2 }}
+            className=&quot;grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2&quot;
+          &gt;
+            {infoCards.map((card, idx) =&gt; (
+              &lt;div
+                key={idx}
+                className=&quot;flex items-center gap-3.5 p-4 rounded-2xl bg-[#120826]/70 border border-purple-500/15 hover:border-purple-500/35 transition-all group backdrop-blur-sm shadow-sm&quot;
+              &gt;
+                &lt;div className=&quot;w-9 h-9 rounded-xl bg-purple-950/80 border border-purple-500/25 flex items-center justify-center group-hover:scale-105 transition-transform flex-shrink-0&quot;&gt;
+                  {card.icon}
+                &lt;/div&gt;
+                &lt;div className=&quot;flex flex-col min-w-0&quot;&gt;
+                  &lt;span className=&quot;text-[11px] font-mono text-purple-300/60 uppercase tracking-wider&quot;&gt;
+                    {card.label}
+                  &lt;/span&gt;
+                  &lt;span className=&quot;text-sm font-semibold text-white truncate&quot;&gt;
+                    {card.value}
+                  &lt;/span&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+            ))}
+          &lt;/motion.div&gt;
+
+          {/* Developer Motto Quote Card */}
+          &lt;motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5, delay: 0.3 }}
+            className=&quot;relative p-5 rounded-2xl bg-gradient-to-r from-[#140a2c] to-[#100624] border border-purple-500/20 mt-2 shadow-lg&quot;
+          &gt;
+            &lt;Quote size={20} className=&quot;text-purple-400/40 mb-2&quot; /&gt;
+            &lt;p className=&quot;text-xs sm:text-sm italic text-purple-200/90 leading-relaxed&quot;&gt;
+              &quot;{PERSONAL_INFO.developerMotto}&quot;
+            &lt;/p&gt;
+            &lt;p className=&quot;text-[11px] font-mono text-purple-400 font-semibold mt-3 flex items-center gap-1.5&quot;&gt;
+              &lt;span&gt;—&lt;/span&gt;
+              &lt;span&gt;{PERSONAL_INFO.mottoAuthor}&lt;/span&gt;
+            &lt;/p&gt;
+          &lt;/motion.div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+  );
+};
+</code></pre>
+    </div>
+
+    <div class="file-card">
+      <div class="file-header">
+        <span>📁 src/components/SkillsSection.tsx</span>
+        <span class="tag">.tsx</span>
+      </div>
+      <pre><code>import React from &#039;react&#039;;
+import { motion } from &#039;motion/react&#039;;
+import { Layers, Wrench, FolderGit2, Calendar, Cpu } from &#039;lucide-react&#039;;
+import { SKILLS_LIST, TOOLS_LIST, STATS } from &#039;../data/portfolioData&#039;;
+
+export const SkillsSection: React.FC = () =&gt; {
+  return (
+    &lt;section id=&quot;skills&quot; className=&quot;relative py-20 sm:py-28 px-4 max-w-6xl mx-auto z-10&quot;&gt;
+      {/* Section Header */}
+      &lt;div className=&quot;flex flex-col items-start mb-12 sm:mb-16&quot;&gt;
+        &lt;motion.div
+          initial={{ opacity: 0, x: -15 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          viewport={{ once: true }}
+          className=&quot;inline-flex items-center gap-2 px-3 py-1 rounded-md bg-purple-950/60 border border-purple-500/25 text-purple-300 text-xs font-mono tracking-widest uppercase mb-3&quot;
+        &gt;
+          &lt;span className=&quot;w-1.5 h-1.5 rounded-full bg-purple-400&quot; /&gt;
+          SKILLS
+        &lt;/motion.div&gt;
+        &lt;motion.h2
+          initial={{ opacity: 0, y: 15 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5 }}
+          className=&quot;text-3xl sm:text-5xl font-bold font-heading text-white tracking-tight&quot;
+        &gt;
+          Tech Stack.
+        &lt;/motion.h2&gt;
+      &lt;/div&gt;
+
+      &lt;div className=&quot;grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12&quot;&gt;
+        {/* Left Column: Proficiency Level Skill Bars */}
+        &lt;motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5 }}
+          className=&quot;lg:col-span-6 space-y-6&quot;
+        &gt;
+          &lt;div className=&quot;flex items-center justify-between pb-2 border-b border-purple-500/15&quot;&gt;
+            &lt;span className=&quot;text-sm font-mono text-purple-300/80 font-semibold uppercase tracking-wider flex items-center gap-2&quot;&gt;
+              &lt;Layers size={16} className=&quot;text-purple-400&quot; /&gt;
+              Proficiency Level
+            &lt;/span&gt;
+          &lt;/div&gt;
+
+          &lt;div className=&quot;space-y-4 pt-1&quot;&gt;
+            {SKILLS_LIST.map((skill, index) =&gt; (
+              &lt;div key={skill.name} className=&quot;space-y-2&quot;&gt;
+                &lt;div className=&quot;flex justify-between items-center text-xs sm:text-sm font-medium&quot;&gt;
+                  &lt;span className=&quot;text-purple-100 flex items-center gap-2 font-mono&quot;&gt;
+                    &lt;span
+                      className=&quot;w-2 h-2 rounded-full&quot;
+                      style={{ backgroundColor: skill.color }}
+                    /&gt;
+                    {skill.name}
+                  &lt;/span&gt;
+                  &lt;span className=&quot;font-mono text-xs text-purple-300/70&quot;&gt;
+                    {skill.level}%
+                  &lt;/span&gt;
+                &lt;/div&gt;
+
+                {/* Progress bar container */}
+                &lt;div className=&quot;h-2 w-full bg-[#180d30] rounded-full overflow-hidden p-0.5 border border-purple-500/10&quot;&gt;
+                  &lt;motion.div
+                    initial={{ width: 0 }}
+                    whileInView={{ width: `${skill.level}%` }}
+                    viewport={{ once: true }}
+                    transition={{ duration: 1, delay: index * 0.08, ease: [0.16, 1, 0.3, 1] }}
+                    className=&quot;h-full rounded-full bg-gradient-to-r from-purple-600 via-violet-500 to-indigo-500 shadow-[0_0_10px_rgba(168,85,247,0.4)]&quot;
+                  /&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+            ))}
+          &lt;/div&gt;
+        &lt;/motion.div&gt;
+
+        {/* Right Column: Tools &amp; Technologies and Stats */}
+        &lt;motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5, delay: 0.15 }}
+          className=&quot;lg:col-span-6 flex flex-col justify-between gap-8&quot;
+        &gt;
+          {/* Tools &amp; Tech Chips */}
+          &lt;div className=&quot;space-y-4&quot;&gt;
+            &lt;div className=&quot;flex items-center justify-between pb-2 border-b border-purple-500/15&quot;&gt;
+              &lt;span className=&quot;text-sm font-mono text-purple-300/80 font-semibold uppercase tracking-wider flex items-center gap-2&quot;&gt;
+                &lt;Wrench size={16} className=&quot;text-purple-400&quot; /&gt;
+                Tools &amp; Technologies
+              &lt;/span&gt;
+            &lt;/div&gt;
+
+            &lt;div className=&quot;flex flex-wrap gap-2.5 pt-2&quot;&gt;
+              {TOOLS_LIST.map((tool, idx) =&gt; (
+                &lt;motion.div
+                  key={tool}
+                  initial={{ opacity: 0, scale: 0.9 }}
+                  whileInView={{ opacity: 1, scale: 1 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: idx * 0.04 }}
+                  className=&quot;px-3.5 py-1.5 rounded-xl bg-[#120726]/80 border border-purple-500/20 hover:border-purple-400/50 text-xs font-mono text-purple-200 hover:text-white transition-all transform hover:-translate-y-0.5 shadow-sm&quot;
+                &gt;
+                  {tool}
+                &lt;/motion.div&gt;
+              ))}
+            &lt;/div&gt;
+          &lt;/div&gt;
+
+          {/* 3 Stat Highlight Cards */}
+          &lt;div className=&quot;grid grid-cols-3 gap-3 sm:gap-4 pt-4&quot;&gt;
+            {STATS.map((stat, idx) =&gt; {
+              const icons = [
+                &lt;FolderGit2 key=&quot;1&quot; size={18} className=&quot;text-purple-400 mb-1&quot; /&gt;,
+                &lt;Calendar key=&quot;2&quot; size={18} className=&quot;text-pink-400 mb-1&quot; /&gt;,
+                &lt;Cpu key=&quot;3&quot; size={18} className=&quot;text-cyan-400 mb-1&quot; /&gt;,
+              ];
+
+              return (
+                &lt;motion.div
+                  key={idx}
+                  initial={{ opacity: 0, y: 15 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 0.4, delay: 0.2 + idx * 0.1 }}
+                  className=&quot;flex flex-col items-center justify-center p-4 sm:p-5 rounded-2xl bg-gradient-to-b from-[#160a30]/80 to-[#100624]/80 border border-purple-500/20 text-center shadow-lg hover:border-purple-400/40 transition-colors&quot;
+                &gt;
+                  {icons[idx]}
+                  &lt;span className=&quot;text-2xl sm:text-3xl font-extrabold font-heading text-white tracking-tight&quot;&gt;
+                    {stat.value}
+                  &lt;/span&gt;
+                  &lt;span className=&quot;text-[11px] sm:text-xs font-mono text-purple-300/60 mt-1 uppercase tracking-wider&quot;&gt;
+                    {stat.label}
+                  &lt;/span&gt;
+                &lt;/motion.div&gt;
+              );
+            })}
+          &lt;/div&gt;
+        &lt;/motion.div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+  );
+};
+</code></pre>
+    </div>
+
+    <div class="file-card">
+      <div class="file-header">
+        <span>📁 src/components/ContactSection.tsx</span>
+        <span class="tag">.tsx</span>
+      </div>
+      <pre><code>import React, { useState } from &#039;react&#039;;
+import { motion } from &#039;motion/react&#039;;
+import { Mail, Instagram, Send, MessageCircle, ArrowUpRight } from &#039;lucide-react&#039;;
+import { ContactModal } from &#039;./ContactModal&#039;;
+import { PERSONAL_INFO } from &#039;../data/portfolioData&#039;;
+
+export const ContactSection: React.FC = () =&gt; {
+  const [modalOpen, setModalOpen] = useState(false);
+
+  // Social cards: Instagram and WhatsApp
+  const socialLinks = [
+    {
+      name: &#039;Instagram&#039;,
+      handle: &#039;@rx.yannz&#039;,
+      url: &#039;https://www.instagram.com/rx.yannz?igsh=MTJ3YnY2cGZhZHgxcg==&#039;,
+      icon: &lt;Instagram size={24} className=&quot;text-purple-300 group-hover:text-pink-400 transition-colors&quot; /&gt;,
+      color: &#039;border-purple-500/20 hover:border-pink-500/50 hover:bg-purple-950/40&#039;,
+      badge: &#039;Follow &amp; DM&#039;,
+    },
+    {
+      name: &#039;WhatsApp&#039;,
+      handle: &#039;085693279701&#039;,
+      url: &#039;https://wa.me/6285693279701?text=Halo%20Febriansyah,%20saya%20tertarik%20untuk%20berkolaborasi!&#039;,
+      icon: (
+        &lt;svg
+          className=&quot;w-6 h-6 fill-current text-purple-300 group-hover:text-emerald-400 transition-colors&quot;
+          viewBox=&quot;0 0 24 24&quot;
+        &gt;
+          &lt;path d=&quot;M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z&quot; /&gt;
+        &lt;/svg&gt;
+      ),
+      color: &#039;border-purple-500/20 hover:border-emerald-500/50 hover:bg-emerald-950/20&#039;,
+      badge: &#039;Chat Langsung&#039;,
+    },
+  ];
+
+  return (
+    &lt;section id=&quot;contact&quot; className=&quot;relative py-20 sm:py-28 px-4 max-w-4xl mx-auto text-center z-10&quot;&gt;
+      {/* Background radial glow */}
+      &lt;div className=&quot;absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-80 sm:w-96 h-80 sm:h-96 bg-purple-600/15 rounded-full blur-[100px] pointer-events-none -z-10&quot; /&gt;
+
+      {/* Eyebrow */}
+      &lt;motion.div
+        initial={{ opacity: 0, y: 15 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        className=&quot;inline-flex items-center gap-2 px-3 py-1 rounded-md bg-purple-950/60 border border-purple-500/25 text-purple-300 text-xs font-mono tracking-widest uppercase mb-4&quot;
+      &gt;
+        &lt;span className=&quot;w-1.5 h-1.5 rounded-full bg-purple-400&quot; /&gt;
+        CONTACT
+      &lt;/motion.div&gt;
+
+      {/* Main Heading */}
+      &lt;motion.h2
+        initial={{ opacity: 0, y: 15 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.5 }}
+        className=&quot;text-3xl sm:text-5xl md:text-6xl font-bold font-heading text-white tracking-tight mb-4&quot;
+      &gt;
+        Let&#039;s work together.
+      &lt;/motion.h2&gt;
+
+      {/* Subtext */}
+      &lt;motion.p
+        initial={{ opacity: 0, y: 15 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.5, delay: 0.1 }}
+        className=&quot;text-sm sm:text-base text-purple-200/80 max-w-xl mx-auto leading-relaxed mb-10&quot;
+      &gt;
+        Saya terbuka untuk kolaborasi, belajar bareng, dan proyek desain maupun coding! Hubungi saya lewat WhatsApp, Instagram, atau Email di bawah ini.
+      &lt;/motion.p&gt;
+
+      {/* Social Cards Grid */}
+      &lt;motion.div
+        initial={{ opacity: 0, y: 20 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.5, delay: 0.2 }}
+        className=&quot;grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-lg mx-auto mb-10&quot;
+      &gt;
+        {socialLinks.map((social) =&gt; (
+          &lt;a
+            key={social.name}
+            href={social.url}
+            target=&quot;_blank&quot;
+            rel=&quot;noreferrer&quot;
+            className={`group relative flex flex-col items-center justify-center p-6 rounded-2xl bg-[#110724]/70 border ${social.color} backdrop-blur-sm transition-all duration-300 transform hover:-translate-y-1 hover:shadow-[0_10px_25px_-5px_rgba(147,51,234,0.3)] cursor-pointer`}
+          &gt;
+            &lt;div className=&quot;mb-3 transform group-hover:scale-110 transition-transform&quot;&gt;
+              {social.icon}
+            &lt;/div&gt;
+            &lt;span className=&quot;text-sm font-semibold text-white group-hover:text-purple-200 transition-colors&quot;&gt;
+              {social.name}
+            &lt;/span&gt;
+            &lt;span className=&quot;text-[11px] font-mono text-purple-400/70 group-hover:text-purple-300 transition-colors mt-0.5&quot;&gt;
+              {social.handle}
+            &lt;/span&gt;
+            &lt;div className=&quot;mt-2.5 inline-flex items-center gap-1 text-[10px] font-mono text-purple-400/50 group-hover:text-purple-300 transition-colors&quot;&gt;
+              &lt;span&gt;{social.badge}&lt;/span&gt;
+              &lt;ArrowUpRight size={12} /&gt;
+            &lt;/div&gt;
+          &lt;/a&gt;
+        ))}
+      &lt;/motion.div&gt;
+
+      {/* Direct Contact Buttons */}
+      &lt;motion.div
+        initial={{ opacity: 0, y: 20 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.5, delay: 0.3 }}
+        className=&quot;flex flex-wrap items-center justify-center gap-3&quot;
+      &gt;
+        &lt;a
+          href={PERSONAL_INFO.whatsappUrl}
+          target=&quot;_blank&quot;
+          rel=&quot;noreferrer&quot;
+          className=&quot;inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-emerald-600 via-green-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 border border-emerald-400/30 shadow-[0_0_25px_rgba(16,185,129,0.4)] hover:shadow-[0_0_35px_rgba(52,211,153,0.6)] transition-all transform hover:-translate-y-0.5 active:translate-y-0 cursor-pointer&quot;
+        &gt;
+          &lt;MessageCircle size={16} className=&quot;text-emerald-100&quot; /&gt;
+          &lt;span&gt;Chat WhatsApp ({PERSONAL_INFO.whatsapp})&lt;/span&gt;
+        &lt;/a&gt;
+
+        &lt;button
+          onClick={() =&gt; setModalOpen(true)}
+          className=&quot;inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-purple-600 via-violet-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 border border-purple-400/30 shadow-[0_0_25px_rgba(147,51,234,0.45)] hover:shadow-[0_0_35px_rgba(168,85,247,0.7)] transition-all transform hover:-translate-y-0.5 active:translate-y-0 cursor-pointer&quot;
+        &gt;
+          &lt;Send size={16} className=&quot;text-purple-200&quot; /&gt;
+          &lt;span&gt;Kirim Email&lt;/span&gt;
+        &lt;/button&gt;
+
+        &lt;a
+          href={`mailto:${PERSONAL_INFO.email}`}
+          className=&quot;inline-flex items-center gap-2 px-6 py-3.5 rounded-full text-sm font-mono text-purple-300 bg-[#160a30]/80 hover:bg-purple-900/40 border border-purple-500/25 hover:border-purple-400/50 backdrop-blur-md transition-all transform hover:-translate-y-0.5 cursor-pointer&quot;
+        &gt;
+          &lt;Mail size={16} className=&quot;text-purple-400&quot; /&gt;
+          &lt;span&gt;{PERSONAL_INFO.email}&lt;/span&gt;
+        &lt;/a&gt;
+      &lt;/motion.div&gt;
+
+      {/* Contact Modal */}
+      &lt;ContactModal
+        isOpen={modalOpen}
+        onClose={() =&gt; setModalOpen(false)}
+      /&gt;
+    &lt;/section&gt;
+  );
+};
+
+</code></pre>
+    </div>
+
+    <div class="file-card">
+      <div class="file-header">
+        <span>📁 src/components/Footer.tsx</span>
+        <span class="tag">.tsx</span>
+      </div>
+      <pre><code>import React from &#039;react&#039;;
+import { Code2, Heart } from &#039;lucide-react&#039;;
+import { PERSONAL_INFO } from &#039;../data/portfolioData&#039;;
+
+export const Footer: React.FC = () =&gt; {
+  return (
+    &lt;footer className=&quot;relative w-full border-t border-purple-500/15 bg-[#090416] py-8 px-4 z-10&quot;&gt;
+      &lt;div className=&quot;max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left&quot;&gt;
+        {/* Left: Brand */}
+        &lt;div className=&quot;flex items-center gap-2&quot;&gt;
+          &lt;span className=&quot;flex items-center justify-center w-6 h-6 rounded-full bg-purple-950/80 border border-purple-500/40 text-purple-300&quot;&gt;
+            &lt;Code2 size={13} className=&quot;text-purple-400&quot; /&gt;
+          &lt;/span&gt;
+          &lt;span className=&quot;font-heading font-bold text-sm text-white&quot;&gt;
+            {PERSONAL_INFO.name}
+          &lt;/span&gt;
+        &lt;/div&gt;
+
+        {/* Center: Copyright note */}
+        &lt;p className=&quot;text-xs font-mono text-purple-300/60&quot;&gt;
+          © {new Date().getFullYear()} {PERSONAL_INFO.name}. Built with React, TailwindCSS &amp; Motion.
+        &lt;/p&gt;
+
+        {/* Right: Availability Badge */}
+        &lt;div className=&quot;flex items-center gap-2 px-3 py-1 rounded-full bg-purple-950/50 border border-purple-500/20 text-xs font-mono text-purple-300&quot;&gt;
+          &lt;span className=&quot;w-2 h-2 rounded-full bg-emerald-400 animate-pulse&quot; /&gt;
+          &lt;span&gt;{PERSONAL_INFO.availabilityStatus}&lt;/span&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/footer&gt;
+  );
+};
+</code></pre>
+    </div>
+
+    <div class="file-card">
+      <div class="file-header">
+        <span>📁 src/components/ContactModal.tsx</span>
+        <span class="tag">.tsx</span>
+      </div>
+      <pre><code>import React, { useState } from &#039;react&#039;;
+import { motion, AnimatePresence } from &#039;motion/react&#039;;
+import { X, Send, Copy, Check, Mail, MessageSquare, User, Sparkles } from &#039;lucide-react&#039;;
+import confetti from &#039;canvas-confetti&#039;;
+import { PERSONAL_INFO } from &#039;../data/portfolioData&#039;;
+
+interface ContactModalProps {
+  isOpen: boolean;
+  onClose: () =&gt; void;
+  defaultSubject?: string;
+}
+
+export const ContactModal: React.FC&lt;ContactModalProps&gt; = ({ isOpen, onClose, defaultSubject = &#039;&#039; }) =&gt; {
+  const [copied, setCopied] = useState(false);
+  const [formData, setFormData] = useState({
+    name: &#039;&#039;,
+    email: &#039;&#039;,
+    subject: defaultSubject || &#039;Kolaborasi Proyek / Pertanyaan&#039;,
+    message: &#039;&#039;,
+  });
+  const [submitted, setSubmitted] = useState(false);
+
+  const handleCopyEmail = () =&gt; {
+    navigator.clipboard.writeText(PERSONAL_INFO.email);
+    setCopied(true);
+    confetti({
+      particleCount: 40,
+      spread: 60,
+      origin: { y: 0.6 },
+      colors: [&#039;#a855f7&#039;, &#039;#6366f1&#039;, &#039;#ec4899&#039;, &#039;#ffffff&#039;],
+    });
+    setTimeout(() =&gt; setCopied(false), 2500);
+  };
+
+  const handleSubmit = (e: React.FormEvent) =&gt; {
+    e.preventDefault();
+    setSubmitted(true);
+
+    confetti({
+      particleCount: 80,
+      spread: 70,
+      origin: { y: 0.5 },
+      colors: [&#039;#a855f7&#039;, &#039;#8b5cf6&#039;, &#039;#38bdf8&#039;, &#039;#34d399&#039;],
+    });
+
+    // Also trigger mailto as a fallback
+    const mailtoUrl = `mailto:${PERSONAL_INFO.email}?subject=${encodeURIComponent(
+      formData.subject
+    )}&amp;body=${encodeURIComponent(
+      `Nama: ${formData.name}\nEmail: ${formData.email}\n\nPesan:\n${formData.message}`
+    )}`;
+
+    setTimeout(() =&gt; {
+      window.location.href = mailtoUrl;
+    }, 800);
+  };
+
+  if (!isOpen) return null;
+
+  return (
+    &lt;AnimatePresence&gt;
+      &lt;div className=&quot;fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 overflow-y-auto&quot;&gt;
+        {/* Backdrop overlay */}
+        &lt;motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          exit={{ opacity: 0 }}
+          onClick={onClose}
+          className=&quot;fixed inset-0 bg-black/80 backdrop-blur-md -z-10&quot;
+        /&gt;
+
+        {/* Modal Window */}
+        &lt;motion.div
+          initial={{ opacity: 0, scale: 0.93, y: 20 }}
+          animate={{ opacity: 1, scale: 1, y: 0 }}
+          exit={{ opacity: 0, scale: 0.93, y: 20 }}
+          transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
+          className=&quot;relative w-full max-w-lg bg-[#110724] border border-purple-500/30 rounded-3xl p-6 sm:p-8 shadow-2xl overflow-hidden my-auto&quot;
+        &gt;
+          {/* Top glow */}
+          &lt;div className=&quot;absolute top-0 right-0 w-60 h-60 bg-purple-600/15 rounded-full blur-3xl pointer-events-none&quot; /&gt;
+
+          {/* Close button */}
+          &lt;button
+            onClick={onClose}
+            className=&quot;absolute top-5 right-5 p-2 rounded-full bg-purple-950/60 border border-purple-500/30 text-purple-300 hover:text-white hover:bg-purple-900 transition-colors z-10 cursor-pointer&quot;
+            aria-label=&quot;Close modal&quot;
+          &gt;
+            &lt;X size={18} /&gt;
+          &lt;/button&gt;
+
+          {/* Header */}
+          &lt;div className=&quot;mb-6&quot;&gt;
+            &lt;div className=&quot;inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-purple-950/70 border border-purple-500/30 text-purple-300 text-xs font-mono mb-2.5&quot;&gt;
+              &lt;Sparkles size={13} className=&quot;text-purple-400&quot; /&gt;
+              &lt;span&gt;Get In Touch&lt;/span&gt;
+            &lt;/div&gt;
+            &lt;h3 className=&quot;text-2xl sm:text-3xl font-bold font-heading text-white&quot;&gt;
+              Kirim Pesan ke Febriansyah
+            &lt;/h3&gt;
+            &lt;p className=&quot;text-xs sm:text-sm text-purple-200/70 mt-1.5&quot;&gt;
+              Ada ide kolaborasi, tawaran proyek, atau ingin diskusi teknologi?
+            &lt;/p&gt;
+          &lt;/div&gt;
+
+          {/* Copy Direct Email Bar */}
+          &lt;div className=&quot;flex items-center justify-between p-3 rounded-xl bg-purple-950/40 border border-purple-500/20 mb-6&quot;&gt;
+            &lt;div className=&quot;flex items-center gap-2.5 min-w-0&quot;&gt;
+              &lt;Mail size={16} className=&quot;text-purple-400 flex-shrink-0&quot; /&gt;
+              &lt;span className=&quot;text-xs sm:text-sm font-mono text-purple-200 truncate&quot;&gt;
+                {PERSONAL_INFO.email}
+              &lt;/span&gt;
+            &lt;/div&gt;
+            &lt;button
+              onClick={handleCopyEmail}
+              className=&quot;flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-purple-900/60 hover:bg-purple-800 text-purple-200 hover:text-white text-xs font-mono font-medium transition-colors cursor-pointer flex-shrink-0&quot;
+            &gt;
+              {copied ? (
+                &lt;&gt;
+                  &lt;Check size={13} className=&quot;text-emerald-400&quot; /&gt;
+                  &lt;span className=&quot;text-emerald-400&quot;&gt;Tersalin!&lt;/span&gt;
+                &lt;/&gt;
+              ) : (
+                &lt;&gt;
+                  &lt;Copy size={13} /&gt;
+                  &lt;span&gt;Salin&lt;/span&gt;
+                &lt;/&gt;
+              )}
+            &lt;/button&gt;
+          &lt;/div&gt;
+
+          {submitted ? (
+            &lt;motion.div
+              initial={{ opacity: 0, scale: 0.95 }}
+              animate={{ opacity: 1, scale: 1 }}
+              className=&quot;p-6 rounded-2xl bg-purple-950/40 border border-purple-500/30 text-center space-y-3&quot;
+            &gt;
+              &lt;div className=&quot;w-12 h-12 rounded-full bg-purple-600/30 border border-purple-400/40 flex items-center justify-center mx-auto text-purple-300&quot;&gt;
+                &lt;Check size={24} /&gt;
+              &lt;/div&gt;
+              &lt;h4 className=&quot;text-lg font-bold font-heading text-white&quot;&gt;
+                Pesan Siap Dikirim!
+              &lt;/h4&gt;
+              &lt;p className=&quot;text-xs sm:text-sm text-purple-200/80&quot;&gt;
+                Aplikasi email Anda sedang dibuka. Terima kasih telah menghubungi!
+              &lt;/p&gt;
+              &lt;button
+                onClick={onClose}
+                className=&quot;mt-4 px-6 py-2 rounded-xl text-xs font-semibold text-white bg-purple-600 hover:bg-purple-500 transition-colors cursor-pointer&quot;
+              &gt;
+                Selesai
+              &lt;/button&gt;
+            &lt;/motion.div&gt;
+          ) : (
+            &lt;form onSubmit={handleSubmit} className=&quot;space-y-4&quot;&gt;
+              &lt;div&gt;
+                &lt;label className=&quot;block text-xs font-mono text-purple-300/80 mb-1.5 uppercase tracking-wider&quot;&gt;
+                  Nama Anda
+                &lt;/label&gt;
+                &lt;div className=&quot;relative&quot;&gt;
+                  &lt;User size={15} className=&quot;absolute left-3.5 top-1/2 -translate-y-1/2 text-purple-400/50&quot; /&gt;
+                  &lt;input
+                    type=&quot;text&quot;
+                    required
+                    placeholder=&quot;Masukkan nama atau institusi&quot;
+                    value={formData.name}
+                    onChange={(e) =&gt; setFormData({ ...formData, name: e.target.value })}
+                    className=&quot;w-full bg-[#160a30] border border-purple-500/20 focus:border-purple-400 rounded-xl pl-10 pr-4 py-2.5 text-sm text-white placeholder:text-purple-400/30 focus:outline-none transition-colors&quot;
+                  /&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+
+              &lt;div&gt;
+                &lt;label className=&quot;block text-xs font-mono text-purple-300/80 mb-1.5 uppercase tracking-wider&quot;&gt;
+                  Email Anda
+                &lt;/label&gt;
+                &lt;div className=&quot;relative&quot;&gt;
+                  &lt;Mail size={15} className=&quot;absolute left-3.5 top-1/2 -translate-y-1/2 text-purple-400/50&quot; /&gt;
+                  &lt;input
+                    type=&quot;email&quot;
+                    required
+                    placeholder=&quot;email.anda@contoh.com&quot;
+                    value={formData.email}
+                    onChange={(e) =&gt; setFormData({ ...formData, email: e.target.value })}
+                    className=&quot;w-full bg-[#160a30] border border-purple-500/20 focus:border-purple-400 rounded-xl pl-10 pr-4 py-2.5 text-sm text-white placeholder:text-purple-400/30 focus:outline-none transition-colors&quot;
+                  /&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+
+              &lt;div&gt;
+                &lt;label className=&quot;block text-xs font-mono text-purple-300/80 mb-1.5 uppercase tracking-wider&quot;&gt;
+                  Pesan
+                &lt;/label&gt;
+                &lt;div className=&quot;relative&quot;&gt;
+                  &lt;MessageSquare size={15} className=&quot;absolute left-3.5 top-3.5 text-purple-400/50&quot; /&gt;
+                  &lt;textarea
+                    required
+                    rows={3}
+                    placeholder=&quot;Tuliskan pesan atau detail proyek Anda di sini...&quot;
+                    value={formData.message}
+                    onChange={(e) =&gt; setFormData({ ...formData, message: e.target.value })}
+                    className=&quot;w-full bg-[#160a30] border border-purple-500/20 focus:border-purple-400 rounded-xl pl-10 pr-4 py-2.5 text-sm text-white placeholder:text-purple-400/30 focus:outline-none transition-colors resize-none&quot;
+                  /&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+
+              &lt;button
+                type=&quot;submit&quot;
+                className=&quot;w-full flex items-center justify-center gap-2 py-3 rounded-xl text-sm font-semibold text-white bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 border border-purple-400/30 shadow-[0_0_20px_rgba(147,51,234,0.4)] hover:shadow-[0_0_30px_rgba(168,85,247,0.6)] transition-all cursor-pointer transform hover:-translate-y-0.5 active:translate-y-0&quot;
+              &gt;
+                &lt;Send size={16} /&gt;
+                &lt;span&gt;Kirim Pesan&lt;/span&gt;
+              &lt;/button&gt;
+            &lt;/form&gt;
+          )}
+        &lt;/motion.div&gt;
+      &lt;/div&gt;
+    &lt;/AnimatePresence&gt;
+  );
+};
+</code></pre>
+    </div>
+
+    <div class="file-card">
+      <div class="file-header">
+        <span>📁 src/components/HireModal.tsx</span>
+        <span class="tag">.tsx</span>
+      </div>
+      <pre><code>import React, { useState } from &#039;react&#039;;
+import { motion, AnimatePresence } from &#039;motion/react&#039;;
+import { X, Send, Sparkles, Check, MessageSquare, Phone, Mail, Calendar } from &#039;lucide-react&#039;;
+import confetti from &#039;canvas-confetti&#039;;
+import { PERSONAL_INFO } from &#039;../data/portfolioData&#039;;
+
+interface HireModalProps {
+  isOpen: boolean;
+  onClose: () =&gt; void;
+}
+
+export const HireModal: React.FC&lt;HireModalProps&gt; = ({ isOpen, onClose }) =&gt; {
+  const [projectType, setProjectType] = useState(&#039;Website / Web App&#039;);
+  const [timeline, setTimeline] = useState(&#039;1 - 2 Minggu&#039;);
+  const [message, setMessage] = useState(&#039;&#039;);
+  const [clientName, setClientName] = useState(&#039;&#039;);
+  const [clientEmail, setClientEmail] = useState(&#039;&#039;);
+  const [submitted, setSubmitted] = useState(false);
+
+  const projectTypes = [
+    &#039;Website / Landing Page&#039;,
+    &#039;Web Application (React)&#039;,
+    &#039;Frontend Slicing&#039;,
+    &#039;Custom Script / Python&#039;,
+    &#039;Lainnya / Kolaborasi&#039;
+  ];
+
+  const timelines = [&#039;&lt; 1 Minggu&#039;, &#039;1 - 2 Minggu&#039;, &#039;1 Bulan&#039;, &#039;Fleksibel&#039;];
+
+  const handleSubmit = (e: React.FormEvent) =&gt; {
+    e.preventDefault();
+    setSubmitted(true);
+
+    confetti({
+      particleCount: 70,
+      spread: 70,
+      origin: { y: 0.5 },
+      colors: [&#039;#a855f7&#039;, &#039;#6366f1&#039;, &#039;#ec4899&#039;, &#039;#38bdf8&#039;],
+    });
+
+    const subject = `Tawaran Proyek: ${projectType} - dari ${clientName}`;
+    const body = `Halo Febriansyah Azhari,\n\nNama: ${clientName}\nEmail: ${clientEmail}\nJenis Proyek: ${projectType}\nEstimasi Timeline: ${timeline}\n\nDetail Proyek:\n${message}`;
+
+    const mailtoUrl = `mailto:${PERSONAL_INFO.email}?subject=${encodeURIComponent(
+      subject
+    )}&amp;body=${encodeURIComponent(body)}`;
+
+    setTimeout(() =&gt; {
+      window.location.href = mailtoUrl;
+    }, 800);
+  };
+
+  if (!isOpen) return null;
+
+  return (
+    &lt;AnimatePresence&gt;
+      &lt;div className=&quot;fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 overflow-y-auto&quot;&gt;
+        &lt;motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          exit={{ opacity: 0 }}
+          onClick={onClose}
+          className=&quot;fixed inset-0 bg-black/80 backdrop-blur-md -z-10&quot;
+        /&gt;
+
+        &lt;motion.div
+          initial={{ opacity: 0, scale: 0.92, y: 20 }}
+          animate={{ opacity: 1, scale: 1, y: 0 }}
+          exit={{ opacity: 0, scale: 0.92, y: 20 }}
+          transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
+          className=&quot;relative w-full max-w-lg bg-[#110724] border border-purple-500/30 rounded-3xl p-6 sm:p-8 shadow-2xl overflow-hidden my-auto&quot;
+        &gt;
+          &lt;div className=&quot;absolute top-0 right-0 w-64 h-64 bg-purple-600/15 rounded-full blur-3xl pointer-events-none&quot; /&gt;
+
+          &lt;button
+            onClick={onClose}
+            className=&quot;absolute top-5 right-5 p-2 rounded-full bg-purple-950/60 border border-purple-500/30 text-purple-300 hover:text-white hover:bg-purple-900 transition-colors z-10 cursor-pointer&quot;
+            aria-label=&quot;Close modal&quot;
+          &gt;
+            &lt;X size={18} /&gt;
+          &lt;/button&gt;
+
+          &lt;div className=&quot;mb-6&quot;&gt;
+            &lt;div className=&quot;inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-purple-950/70 border border-purple-500/30 text-purple-300 text-xs font-mono mb-2.5&quot;&gt;
+              &lt;Sparkles size={13} className=&quot;text-purple-400&quot; /&gt;
+              &lt;span&gt;Hire / Collaboration&lt;/span&gt;
+            &lt;/div&gt;
+            &lt;h3 className=&quot;text-2xl sm:text-3xl font-bold font-heading text-white&quot;&gt;
+              Mulai Proyek Bersama
+            &lt;/h3&gt;
+            &lt;p className=&quot;text-xs sm:text-sm text-purple-200/70 mt-1.5&quot;&gt;
+              Ceritakan kebutuhan website atau aplikasi yang ingin Anda kembangkan.
+            &lt;/p&gt;
+          &lt;/div&gt;
+
+          {submitted ? (
+            &lt;motion.div
+              initial={{ opacity: 0, scale: 0.95 }}
+              animate={{ opacity: 1, scale: 1 }}
+              className=&quot;p-6 rounded-2xl bg-purple-950/40 border border-purple-500/30 text-center space-y-3&quot;
+            &gt;
+              &lt;div className=&quot;w-12 h-12 rounded-full bg-purple-600/30 border border-purple-400/40 flex items-center justify-center mx-auto text-purple-300&quot;&gt;
+                &lt;Check size={24} /&gt;
+              &lt;/div&gt;
+              &lt;h4 className=&quot;text-lg font-bold font-heading text-white&quot;&gt;
+                Brief Terkirim!
+              &lt;/h4&gt;
+              &lt;p className=&quot;text-xs sm:text-sm text-purple-200/80&quot;&gt;
+                Email Anda siap dikirimkan langsung ke Febriansyah Azhari.
+              &lt;/p&gt;
+              &lt;button
+                onClick={onClose}
+                className=&quot;mt-4 px-6 py-2 rounded-xl text-xs font-semibold text-white bg-purple-600 hover:bg-purple-500 transition-colors cursor-pointer&quot;
+              &gt;
+                Tutup
+              &lt;/button&gt;
+            &lt;/motion.div&gt;
+          ) : (
+            &lt;form onSubmit={handleSubmit} className=&quot;space-y-4&quot;&gt;
+              &lt;div&gt;
+                &lt;label className=&quot;block text-xs font-mono text-purple-300/80 mb-1.5 uppercase tracking-wider&quot;&gt;
+                  Jenis Proyek
+                &lt;/label&gt;
+                &lt;div className=&quot;flex flex-wrap gap-1.5&quot;&gt;
+                  {projectTypes.map((type) =&gt; (
+                    &lt;button
+                      key={type}
+                      type=&quot;button&quot;
+                      onClick={() =&gt; setProjectType(type)}
+                      className={`px-3 py-1.5 rounded-lg text-xs font-mono transition-all cursor-pointer ${
+                        projectType === type
+                          ? &#039;bg-purple-600 text-white border border-purple-400/40 shadow-sm&#039;
+                          : &#039;bg-[#160a30] text-purple-300/70 border border-purple-500/20 hover:border-purple-400/40 hover:text-white&#039;
+                      }`}
+                    &gt;
+                      {type}
+                    &lt;/button&gt;
+                  ))}
+                &lt;/div&gt;
+              &lt;/div&gt;
+
+              &lt;div className=&quot;grid grid-cols-1 sm:grid-cols-2 gap-3&quot;&gt;
+                &lt;div&gt;
+                  &lt;label className=&quot;block text-xs font-mono text-purple-300/80 mb-1.5 uppercase tracking-wider&quot;&gt;
+                    Nama Anda / Brand
+                  &lt;/label&gt;
+                  &lt;input
+                    type=&quot;text&quot;
+                    required
+                    placeholder=&quot;Nama Anda&quot;
+                    value={clientName}
+                    onChange={(e) =&gt; setClientName(e.target.value)}
+                    className=&quot;w-full bg-[#160a30] border border-purple-500/20 focus:border-purple-400 rounded-xl px-3.5 py-2 text-xs sm:text-sm text-white placeholder:text-purple-400/30 focus:outline-none transition-colors&quot;
+                  /&gt;
+                &lt;/div&gt;
+                &lt;div&gt;
+                  &lt;label className=&quot;block text-xs font-mono text-purple-300/80 mb-1.5 uppercase tracking-wider&quot;&gt;
+                    Email Kontak
+                  &lt;/label&gt;
+                  &lt;input
+                    type=&quot;email&quot;
+                    required
+                    placeholder=&quot;email@anda.com&quot;
+                    value={clientEmail}
+                    onChange={(e) =&gt; setClientEmail(e.target.value)}
+                    className=&quot;w-full bg-[#160a30] border border-purple-500/20 focus:border-purple-400 rounded-xl px-3.5 py-2 text-xs sm:text-sm text-white placeholder:text-purple-400/30 focus:outline-none transition-colors&quot;
+                  /&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+
+              &lt;div&gt;
+                &lt;label className=&quot;block text-xs font-mono text-purple-300/80 mb-1.5 uppercase tracking-wider&quot;&gt;
+                  Detail Kebutuhan
+                &lt;/label&gt;
+                &lt;textarea
+                  required
+                  rows={3}
+                  placeholder=&quot;Jelaskan gambaran proyek, target waktu, atau referensi desain...&quot;
+                  value={message}
+                  onChange={(e) =&gt; setMessage(e.target.value)}
+                  className=&quot;w-full bg-[#160a30] border border-purple-500/20 focus:border-purple-400 rounded-xl px-3.5 py-2 text-xs sm:text-sm text-white placeholder:text-purple-400/30 focus:outline-none transition-colors resize-none&quot;
+                /&gt;
+              &lt;/div&gt;
+
+              &lt;button
+                type=&quot;submit&quot;
+                className=&quot;w-full flex items-center justify-center gap-2 py-3 rounded-xl text-sm font-semibold text-white bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 border border-purple-400/30 shadow-[0_0_20px_rgba(147,51,234,0.4)] hover:shadow-[0_0_30px_rgba(168,85,247,0.6)] transition-all cursor-pointer transform hover:-translate-y-0.5 active:translate-y-0&quot;
+              &gt;
+                &lt;Send size={15} /&gt;
+                &lt;span&gt;Kirim Brief Proyek&lt;/span&gt;
+              &lt;/button&gt;
+            &lt;/form&gt;
+          )}
+        &lt;/motion.div&gt;
+      &lt;/div&gt;
+    &lt;/AnimatePresence&gt;
+  );
+};
+</code></pre>
+    </div>
+
+    <div class="file-card">
+      <div class="file-header">
+        <span>📁 src/components/ParticleBackground.tsx</span>
+        <span class="tag">.tsx</span>
+      </div>
+      <pre><code>import React, { useEffect, useRef } from &#039;react&#039;;
+
+export const ParticleBackground: React.FC = () =&gt; {
+  const canvasRef = useRef&lt;HTMLCanvasElement | null&gt;(null);
+
+  useEffect(() =&gt; {
+    const canvas = canvasRef.current;
+    if (!canvas) return;
+    const ctx = canvas.getContext(&#039;2d&#039;);
+    if (!ctx) return;
+
+    let animationFrameId: number;
+    let width = (canvas.width = window.innerWidth);
+    let height = (canvas.height = window.innerHeight);
+
+    const handleResize = () =&gt; {
+      if (!canvas) return;
+      width = canvas.width = window.innerWidth;
+      height = canvas.height = window.innerHeight;
+    };
+
+    window.addEventListener(&#039;resize&#039;, handleResize);
+
+    // Particle pool
+    const particleCount = Math.min(Math.floor((width * height) / 14000), 90);
+    interface Particle {
+      x: number;
+      y: number;
+      vx: number;
+      vy: number;
+      size: number;
+      baseAlpha: number;
+      alpha: number;
+      pulseSpeed: number;
+      color: string;
+    }
+
+    const colors = [
+      &#039;rgba(168, 85, 247, &#039;, // purple
+      &#039;rgba(139, 92, 246, &#039;, // violet
+      &#039;rgba(99, 102, 241, &#039;, // indigo
+      &#039;rgba(236, 72, 153, &#039;, // pink
+      &#039;rgba(255, 255, 255, &#039;, // white
+    ];
+
+    const particles: Particle[] = [];
+    for (let i = 0; i &lt; particleCount; i++) {
+      const colorPrefix = colors[Math.floor(Math.random() * colors.length)];
+      particles.push({
+        x: Math.random() * width,
+        y: Math.random() * height,
+        vx: (Math.random() - 0.5) * 0.35,
+        vy: (Math.random() - 0.5) * 0.35,
+        size: Math.random() * 2 + 0.8,
+        baseAlpha: Math.random() * 0.5 + 0.2,
+        alpha: Math.random() * 0.5 + 0.2,
+        pulseSpeed: Math.random() * 0.02 + 0.005,
+        color: colorPrefix,
+      });
+    }
+
+    let mouseX = width / 2;
+    let mouseY = height / 2;
+
+    const handleMouseMove = (e: MouseEvent) =&gt; {
+      mouseX = e.clientX;
+      mouseY = e.clientY;
+    };
+
+    window.addEventListener(&#039;mousemove&#039;, handleMouseMove);
+
+    let time = 0;
+    const render = () =&gt; {
+      time += 0.015;
+      ctx.clearRect(0, 0, width, height);
+
+      // Draw subtle cosmic gradient orbs
+      const grad1 = ctx.createRadialGradient(
+        width * 0.5 + Math.sin(time * 0.5) * 40,
+        height * 0.25 + Math.cos(time * 0.4) * 30,
+        10,
+        width * 0.5,
+        height * 0.25,
+        width * 0.6
+      );
+      grad1.addColorStop(0, &#039;rgba(124, 58, 237, 0.12)&#039;);
+      grad1.addColorStop(0.5, &#039;rgba(79, 70, 229, 0.05)&#039;);
+      grad1.addColorStop(1, &#039;rgba(7, 3, 13, 0)&#039;);
+      ctx.fillStyle = grad1;
+      ctx.fillRect(0, 0, width, height);
+
+      // Render stars &amp; particles
+      particles.forEach((p) =&gt; {
+        p.x += p.vx;
+        p.y += p.vy;
+
+        // Wrap around boundaries
+        if (p.x &lt; 0) p.x = width;
+        if (p.x &gt; width) p.x = 0;
+        if (p.y &lt; 0) p.y = height;
+        if (p.y &gt; height) p.y = 0;
+
+        // Alpha twinkle
+        p.alpha = p.baseAlpha + Math.sin(time * 2 + p.x) * 0.2;
+        const currentAlpha = Math.max(0.05, Math.min(0.9, p.alpha));
+
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+        ctx.fillStyle = `${p.color}${currentAlpha})`;
+        ctx.fill();
+
+        // Subtle glow for larger particles
+        if (p.size &gt; 1.8) {
+          ctx.shadowBlur = 8;
+          ctx.shadowColor = &#039;rgba(168, 85, 247, 0.4)&#039;;
+          ctx.fill();
+          ctx.shadowBlur = 0;
+        }
+      });
+
+      // Subtle connection lines between close particles
+      for (let i = 0; i &lt; particles.length; i++) {
+        for (let j = i + 1; j &lt; particles.length; j++) {
+          const dx = particles[i].x - particles[j].x;
+          const dy = particles[i].y - particles[j].y;
+          const dist = Math.sqrt(dx * dx + dy * dy);
+
+          if (dist &lt; 80) {
+            const lineAlpha = (1 - dist / 80) * 0.12;
+            ctx.beginPath();
+            ctx.moveTo(particles[i].x, particles[i].y);
+            ctx.lineTo(particles[j].x, particles[j].y);
+            ctx.strokeStyle = `rgba(168, 85, 247, ${lineAlpha})`;
+            ctx.lineWidth = 0.6;
+            ctx.stroke();
+          }
+        }
+      }
+
+      animationFrameId = requestAnimationFrame(render);
+    };
+
+    render();
+
+    return () =&gt; {
+      window.removeEventListener(&#039;resize&#039;, handleResize);
+      window.removeEventListener(&#039;mousemove&#039;, handleMouseMove);
+      cancelAnimationFrame(animationFrameId);
+    };
+  }, []);
+
+  return (
+    &lt;canvas
+      ref={canvasRef}
+      className=&quot;fixed inset-0 pointer-events-none z-0 opacity-80&quot;
+    /&gt;
+  );
+};
+</code></pre>
+    </div>
+
+    <div class="file-card">
+      <div class="file-header">
+        <span>📁 src/components/MarqueeTicker.tsx</span>
+        <span class="tag">.tsx</span>
+      </div>
+      <pre><code>import React from &#039;react&#039;;
+import { MARQUEE_ITEMS } from &#039;../data/portfolioData&#039;;
+
+interface MarqueeTickerProps {
+  speed?: &#039;normal&#039; | &#039;fast&#039;;
+  reverse?: boolean;
+}
+
+export const MarqueeTicker: React.FC&lt;MarqueeTickerProps&gt; = ({ reverse = false }) =&gt; {
+  // Duplicate array 4 times for seamless infinite loop
+  const items = [...MARQUEE_ITEMS, ...MARQUEE_ITEMS, ...MARQUEE_ITEMS, ...MARQUEE_ITEMS];
+
+  return (
+    &lt;div className=&quot;relative w-full overflow-hidden py-3 bg-[#0a0418]/60 border-y border-purple-500/15 backdrop-blur-sm select-none&quot;&gt;
+      {/* Left/Right fade mask */}
+      &lt;div className=&quot;absolute left-0 top-0 bottom-0 w-16 sm:w-28 bg-gradient-to-r from-[#07030d] to-transparent z-10 pointer-events-none&quot; /&gt;
+      &lt;div className=&quot;absolute right-0 top-0 bottom-0 w-16 sm:w-28 bg-gradient-to-l from-[#07030d] to-transparent z-10 pointer-events-none&quot; /&gt;
+
+      &lt;div
+        className={`flex whitespace-nowrap gap-6 sm:gap-8 items-center ${
+          reverse ? &#039;animate-marquee flex-row-reverse&#039; : &#039;animate-marquee&#039;
+        }`}
+      &gt;
+        {items.map((tech, idx) =&gt; (
+          &lt;div key={idx} className=&quot;flex items-center gap-6 sm:gap-8&quot;&gt;
+            &lt;span className=&quot;text-xs sm:text-sm font-mono text-purple-200/60 hover:text-purple-300 transition-colors font-medium tracking-wide&quot;&gt;
+              {tech}
+            &lt;/span&gt;
+            &lt;span className=&quot;w-1.5 h-1.5 rounded-full bg-purple-500/40&quot; /&gt;
+          &lt;/div&gt;
+        ))}
+      &lt;/div&gt;
+    &lt;/div&gt;
+  );
+};
+</code></pre>
+    </div>
+
+    <div class="file-card">
+      <div class="file-header">
+        <span>📁 src/components/LoadingScreen.tsx</span>
+        <span class="tag">.tsx</span>
+      </div>
+      <pre><code>import React, { useState, useEffect } from &#039;react&#039;;
+import { motion, AnimatePresence } from &#039;motion/react&#039;;
+
+interface LoadingScreenProps {
+  onComplete: () =&gt; void;
+}
+
+export const LoadingScreen: React.FC&lt;LoadingScreenProps&gt; = ({ onComplete }) =&gt; {
+  const [progress, setProgress] = useState(0);
+  const [typedText, setTypedText] = useState(&#039;&#039;);
+  const fullText = &#039;Welcome To My Portofolio&#039;;
+
+  // Tech badges according to user&#039;s skills: HTML, Figma, Java, JavaScript, Python, Canva
+  const techBadges = [
+    { label: &#039;HTML&#039;, color: &#039;border-orange-500/40 text-orange-400 bg-orange-950/40 shadow-orange-500/20&#039; },
+    { label: &#039;JS&#039;, color: &#039;border-yellow-500/40 text-yellow-400 bg-yellow-950/40 shadow-yellow-500/20&#039; },
+    { label: &#039;JAVA&#039;, color: &#039;border-red-500/40 text-red-400 bg-red-950/40 shadow-red-500/20&#039; },
+    { label: &#039;PY&#039;, color: &#039;border-blue-500/40 text-blue-400 bg-blue-950/40 shadow-blue-500/20&#039; },
+    { label: &#039;FIGMA&#039;, color: &#039;border-purple-500/40 text-purple-400 bg-purple-950/40 shadow-purple-500/20&#039; },
+    { label: &#039;CANVA&#039;, color: &#039;border-cyan-500/40 text-cyan-400 bg-cyan-950/40 shadow-cyan-500/20&#039; },
+  ];
+
+  // Typing effect
+  useEffect(() =&gt; {
+    let index = 0;
+    const typeInterval = setInterval(() =&gt; {
+      if (index &lt;= fullText.length) {
+        setTypedText(fullText.slice(0, index));
+        index++;
+      } else {
+        clearInterval(typeInterval);
+      }
+    }, 45);
+
+    return () =&gt; clearInterval(typeInterval);
+  }, []);
+
+  // Progress counter
+  useEffect(() =&gt; {
+    const timer = setInterval(() =&gt; {
+      setProgress((prev) =&gt; {
+        if (prev &gt;= 100) {
+          clearInterval(timer);
+          setTimeout(() =&gt; {
+            onComplete();
+          }, 350);
+          return 100;
+        }
+        // Random increment for organic feel
+        const inc = Math.floor(Math.random() * 6) + 4;
+        return Math.min(prev + inc, 100);
+      });
+    }, 40);
+
+    return () =&gt; clearInterval(timer);
+  }, [onComplete]);
+
+  return (
+    &lt;motion.div
+      initial={{ opacity: 1 }}
+      exit={{ opacity: 0, scale: 1.02 }}
+      transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+      className=&quot;fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#07030d] text-white select-none px-4&quot;
+    &gt;
+      {/* Background glow circle */}
+      &lt;div className=&quot;absolute w-96 h-96 bg-purple-700/15 rounded-full blur-3xl pointer-events-none&quot; /&gt;
+
+      &lt;div className=&quot;relative z-10 flex flex-col items-center max-w-xl w-full text-center&quot;&gt;
+        {/* Top Glowing Badges */}
+        &lt;motion.div
+          initial={{ opacity: 0, y: -15 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+          className=&quot;flex items-center gap-2.5 sm:gap-3 mb-8&quot;
+        &gt;
+          {techBadges.map((badge, idx) =&gt; (
+            &lt;motion.div
+              key={badge.label}
+              initial={{ scale: 0.8, opacity: 0 }}
+              animate={{ scale: 1, opacity: 1 }}
+              transition={{ delay: idx * 0.08, duration: 0.4 }}
+              className={`px-3 py-1.5 rounded-lg border text-xs font-mono font-semibold tracking-wider backdrop-blur-md shadow-lg ${badge.color}`}
+            &gt;
+              {badge.label}
+            &lt;/motion.div&gt;
+          ))}
+        &lt;/motion.div&gt;
+
+        {/* Main Typed Title */}
+        &lt;motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          className=&quot;min-h-[70px] sm:min-h-[85px] flex items-center justify-center&quot;
+        &gt;
+          &lt;h1 className=&quot;text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight font-heading text-white&quot;&gt;
+            {typedText}
+            &lt;span className=&quot;inline-block w-1.5 h-8 sm:h-12 bg-purple-500 ml-1.5 align-middle animate-pulse&quot; /&gt;
+          &lt;/h1&gt;
+        &lt;/motion.div&gt;
+
+        {/* Subtitle */}
+        &lt;motion.p
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 0.4, duration: 0.5 }}
+          className=&quot;text-xs sm:text-sm font-mono text-purple-300/60 uppercase tracking-[0.25em] mt-3&quot;
+        &gt;
+          ... LOADING EXPERIENCE ...
+        &lt;/motion.p&gt;
+
+        {/* Circular Progress &amp; Percentage */}
+        &lt;motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 0.3 }}
+          className=&quot;mt-12 flex flex-col items-center gap-3&quot;
+        &gt;
+          &lt;div className=&quot;relative flex items-center justify-center&quot;&gt;
+            {/* Progress circle SVG */}
+            &lt;svg className=&quot;w-16 h-16 transform -rotate-90&quot;&gt;
+              &lt;circle
+                cx=&quot;32&quot;
+                cy=&quot;32&quot;
+                r=&quot;26&quot;
+                stroke=&quot;currentColor&quot;
+                strokeWidth=&quot;3&quot;
+                className=&quot;text-purple-950/60&quot;
+                fill=&quot;transparent&quot;
+              /&gt;
+              &lt;circle
+                cx=&quot;32&quot;
+                cy=&quot;32&quot;
+                r=&quot;26&quot;
+                stroke=&quot;currentColor&quot;
+                strokeWidth=&quot;3&quot;
+                className=&quot;text-purple-500 transition-all duration-150 ease-out&quot;
+                fill=&quot;transparent&quot;
+                strokeDasharray={2 * Math.PI * 26}
+                strokeDashoffset={2 * Math.PI * 26 * (1 - progress / 100)}
+                strokeLinecap=&quot;round&quot;
+              /&gt;
+            &lt;/svg&gt;
+            &lt;span className=&quot;absolute font-mono text-xs font-semibold text-purple-200&quot;&gt;
+              {progress}%
+            &lt;/span&gt;
+          &lt;/div&gt;
+
+          &lt;button
+            onClick={onComplete}
+            className=&quot;text-[11px] font-mono text-purple-400/50 hover:text-purple-300 transition-colors uppercase tracking-widest mt-2 cursor-pointer&quot;
+          &gt;
+            Skip Intro
+          &lt;/button&gt;
+        &lt;/motion.div&gt;
+      &lt;/div&gt;
+    &lt;/motion.div&gt;
+  );
+};
+</code></pre>
+    </div>
+
+    <div style="text-align: center; color: #94a3b8; font-size: 12px; margin: 40px 0;">
+      Dibuat otomatis untuk arsip source code • Febriansyah Azhari Portfolio
+    </div>
+  </div>
+</body>
+</html>
